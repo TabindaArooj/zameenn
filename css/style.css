@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ .align-item{
+    align-items: center;
+}
+.d-flex{
+    display: flex;
+}
+.primary-nav{
+    padding-left: 6px;
+    padding-right: 6px;
+     background-color: #02b802; 
+     display: flex;
+     justify-content: space-between;
+}
+.primary-nav ul{
+    list-style-type: none;
+     color: white;
+}
+.primary-nav ul li{
+    margin: 12px;
+}
+.primary-nav ul li a{
+     color: white;
+     text-decoration: none;
+}
+input::placeholder{
+    color: white;
+}
+.id input{
+    padding: 8px 16px;
+height: 9px;
+width: 90px;
+background-color: #02b802;
+color: white;
+border: 1px solid white;
+ border-right: none;
+border-top-left-radius: 6px;
+border-bottom-left-radius: 6px;
+
+}
+.id button{
+    height: 27px;
+    width: 28px;
+    background-color: #02b802;
+    border: 1px solid white;
+    border-left: none;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+.add-property{
+     padding: 8px 16px;
+    height: 27px;
+     border: 1px solid white;
+    border-radius: 6px;
+}  
+.secondary-nav{
+    background-color: white;
+     padding-left: 6px;
+    padding-right: 6px;
+     display: flex;
+     justify-content: space-between;
+}
+.secondary-nav ul li{
+    margin: 8px;
+}
+.secondary-nav ul{
+    list-style-type: none;
+     color: white;
+}
+.left-bordor{
+     height: 25px;
+     background-color: white;
+    padding: 4px 14px;
+     color: #0f0f0f;
+     border-left: 1px solid darkgray;
+}
+.secondary-nav ul li button{
+    height: 25px;
+    background-color: white;
+    padding: 8px 16px;
+     color: #0f0f0f;
+     border: none;
+}
+.hero-section img{
+    width: 100%;
+    display: block;
+}
+.hero-section{
+   
+    position: relative;
+}
+.hero-text{
+    font-size: 28px;
+    margin: 8px;
+}
+.hero-section::after{
+    content: '';
+    background-color: rgba(0, 0, 0, 0.6);
+    inset: 0;
+    position: absolute;
+}
+.hero-detail {
+     /* background-color: rgb(18, 136, 240);  */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    color: white;
+    text-align: center;
+}
+.btn1 button{
+    height: 50px;
+    width: 100px;
+}
+.btn2 ::placeholder{
+    color: rgb(2, 56, 107);
+}
+.Find{
+    padding: 8px;
+    /* position: absolute; */
+    background-color: rgba(0, 0, 0, 0.6);
+    
+}
+.btn1{
+    margin: 16px;
+}
+/* .input1
+{
+  height: 50px;
+  width: 150px;
+}
+.input2{
+    height: 50px;
+  width: 200px;
+} */
+.btn2 button{
+    margin: 8px;
+    height: 53px;
+    width: 150px;
+}
+.input-group {
+    margin: 8px;
+    padding: 8px 16px;
+    background-color: white;
+    height: 35px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+.input-group input{
+    text-decoration: none;
+    color: #0f0f0f;
+     border: none;
+  border-radius: 3px;
+}
+.input-group select{
+     border: none;
+  border-radius: 3px;
+}
+label{
+    padding:  2px 4px;
+    color: rgb(53, 52, 52);
+    display: flex;
+    align-items: start;
+}
+.f-detail {
+    list-style-type: none;  
+}
+.f-detail li a{
+    height: 25px;
+    padding: 4px;
+     color: rgb(4, 87, 102);
+     outline: none;
+     text-decoration: none;
+}
+.no-border{
+    border-left: 1px solid black;
+}
